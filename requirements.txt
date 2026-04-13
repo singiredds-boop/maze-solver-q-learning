@@ -1,0 +1,8 @@
+numpy
+matplotlib
+gymnasium
+pandas
+jupyter
+matplotlib
+numpy
+pandas
